@@ -1,8 +1,1 @@
-Welcome to the Vida-saludable- wiki!echo "# Vida-saludable-" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/GRUPITOtecno/Vida-saludable-.git
-git push -u origin main
-
+![actitudinal](https://github.com/GRUPITOtecno/Vida-saludable-/assets/136195247/bae8fd32-c851-4b7d-84a5-6dc0ecf4c0d6)
